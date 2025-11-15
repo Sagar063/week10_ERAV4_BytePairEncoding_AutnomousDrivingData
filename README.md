@@ -138,7 +138,7 @@ week10_ERAV4_BPE_AutonomousDriving/
 # ▶️ How to Run
 Install requirements:
 ```
-pip install pandas tqdm
+pip install -r requirements.txt
 ```
 
 Run tokenizer training:
@@ -165,10 +165,10 @@ Merge 300/12000: ('SPD_30_35', 'ACC_6_9▁LANE_2') freq=1847
 Merge 12000/12000: (...)
 ```
 
-Full log available in: **bpe_training_log.txt** (./bpe_training_log.txt).
+**Full log available in:** [bpe_training_log.txt](./bpe_training_log.txt)
 
 ---
-📦 driving_bpe.json — Tokenizer Output  (./driving_bpe.json)
+📦 driving_bpe.json — Tokenizer Output  [driving_bpe.json — Tokenizer Output](./driving_bpe.json)
 
 This file contains:
 
