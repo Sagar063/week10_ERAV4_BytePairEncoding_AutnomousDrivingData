@@ -30,6 +30,18 @@ Fields include:
 - Preceding / Following vehicles  
 - Spacing & headway  
 
+You can download the dataset from Kaggle:
+
+🔗 **NGSIM Vehicle Trajectory Data (US-101)**  
+https://www.kaggle.com/datasets/nigelwilliams/ngsim-vehicle-trajectory-data-us-101
+
+After download:
+
+1. Extract the dataset  
+2. Select the required `.txt` file (7:50–8:05 AM time window)  
+3. Place it in:      
+-- data/us101.txt
+
 ### 🧠 What can this dataset be used for?
 - Driver behaviour modeling  
 - Lane-change prediction  
@@ -116,8 +128,8 @@ week10_ERAV4_BPE_AutonomousDriving/
 ├── driving_bpe_tokenizer.py
 ├── train_bpe.py
 │
-├── driving_bpe.json
-├── bpe_training_log.txt
+├── driving_bpe.json       ← Final trained BPE tokenizer (vocab + merges)
+├── bpe_training_log.txt   ← Full 12k merge operations (clickable on GitHub)
 └── README.md
 ```
 
@@ -153,8 +165,20 @@ Merge 300/12000: ('SPD_30_35', 'ACC_6_9▁LANE_2') freq=1847
 Merge 12000/12000: (...)
 ```
 
-Full log available in: **bpe_training_log.txt**
+Full log available in: **bpe_training_log.txt** (./bpe_training_log.txt).
 
+---
+📦 driving_bpe.json — Tokenizer Output  (./driving_bpe.json)
+
+This file contains:
+
+- Full vocabulary (12,019 tokens)
+- Merge rules learned from the dataset
+- Special tokens
+- Atomic + merged driving behavior tokens
+- All BPE operations in HF-compatible JSON
+
+This is the file we will upload to HuggingFace.
 ---
 
 # 📊 Final Results
